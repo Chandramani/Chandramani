@@ -10,7 +10,7 @@ I build agentic AI systems that run in production: agents, MCP servers, retrieva
 
 ### What I'm building in the open
 
-Small, tested, dependency-free Python projects on the parts of agentic AI that decide whether it works in production.
+Small, tested Python projects on the parts of agentic AI that decide whether it works in production, plus applied machine learning for SaaS.
 
 | Project | What it does |
 |---|---|
@@ -19,6 +19,7 @@ Small, tested, dependency-free Python projects on the parts of agentic AI that d
 | [agentic-rag](https://github.com/Chandramani/agentic-rag) | Agentic RAG on LangGraph: tool routing, hybrid retrieval across sources, evidence grading, answer checks and abstention. |
 | [agent-memory-context-engineering](https://github.com/Chandramani/agent-memory-context-engineering) | Context engineering: search, tool selection, pruning, compaction, scratchpads and long-term memory. |
 | [agent-readiness-check](https://github.com/Chandramani/agent-readiness-check) | A GEO and AEO audit: checks whether a web page can be found, quoted and acted on by AI agents. |
+| [saas-propensity](https://github.com/Chandramani/saas-propensity) | Renewal propensity for SaaS accounts: churn, flat renewal or upsell likelihoods from any customer's data, with automatic feature and model selection. |
 
 ### How I work
 
