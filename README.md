@@ -8,9 +8,25 @@ I build agentic AI systems that run in production: agents, MCP servers, retrieva
 - **Before:** founded the data science function at Gainsight; led data science at Zomato Hyperpure.
 - **Author:** *Learning Apache Mahout* (Packt, 2015). The code is in [learningApacheMahout](https://github.com/Chandramani/learningApacheMahout).
 
-### Current projects
+### What I'm building in the open
 
-- [agent-readiness-check](https://github.com/Chandramani/agent-readiness-check): checks whether a website is readable and usable by AI agents.
-- [agent-eval-harness](https://github.com/Chandramani/agent-eval-harness): a small harness for testing agent tool use, with a check on how far a model judge agrees with people.
+Small, tested, dependency-free Python projects on the parts of agentic AI that decide whether it works in production.
+
+| Project | What it does |
+|---|---|
+| [agent-evals](https://github.com/Chandramani/agent-evals) | Evaluates what an agent does, not just what it says: traces, code and judge evaluators, error analysis, version comparison and a release gate. |
+| [agent-loops](https://github.com/Chandramani/agent-loops) | The four loops around an agent: act, verify, react to events and learn from traces. Works with LangChain Deep Agents. |
+| [agent-memory-context-engineering](https://github.com/Chandramani/agent-memory-context-engineering) | Context engineering: search, tool selection, pruning, compaction, scratchpads and long-term memory. |
+| [agent-readiness-check](https://github.com/Chandramani/agent-readiness-check) | A GEO and AEO audit: checks whether a web page can be found, quoted and acted on by AI agents. |
+
+### How I work
+
+- Deterministic code where a rule can decide, a model where judgment is needed, and an evaluation for every place a model is used.
+- Measure before and after. A change ships when it fixes something and breaks nothing that worked.
+- Agents do the delivery. People set the direction and check the results.
+
+### Earlier work
+
+[learningApacheMahout](https://github.com/Chandramani/learningApacheMahout) and [mr_design_patterns](https://github.com/Chandramani/mr_design_patterns): machine learning and MapReduce on Hadoop, from 2012 to 2015.
 
 [LinkedIn](https://www.linkedin.com/in/chandramanitiwary)
