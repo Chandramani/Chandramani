@@ -20,7 +20,7 @@ I build AI products for revenue teams and commerce, spanning search, predictive 
 <summary>More projects</summary>
 
 - [agent-loops](https://github.com/Chandramani/agent-loops) — Act, verify, react to events and learn from traces.
-- [agentic-rag](https://github.com/Chandramani/agentic-rag) — Retrieval across sources, evidence grading and answer checks.
+- [agentic-rag](https://github.com/Chandramani/agentic-rag) — Retrieval across sources, evidence grading, answer checks, guardrails and layered evaluation.
 - [agent-memory-context-engineering](https://github.com/Chandramani/agent-memory-context-engineering) — Tool selection, context pruning, compaction and memory.
 - [agent-evals](https://github.com/Chandramani/agent-evals) — Evaluates agent behavior through traces, evaluators and regression checks.
 - [agent-readiness-check](https://github.com/Chandramani/agent-readiness-check) — Checks whether a web page can be found, quoted and acted on by AI agents.
