@@ -13,7 +13,7 @@ I build AI products for revenue teams and commerce, spanning search, predictive 
 | Project | What it does |
 |---|---|
 | [Son of Anton](https://github.com/Chandramani/son-of-anton) | A personal agent powered by an LLM, with MCP connections, reusable skills and approval-controlled actions. Early working CLI. |
-| [agent-evals](https://github.com/Chandramani/agent-evals) | Evaluates agent behavior through traces, evaluators and regression checks. |
+| [mcp-server-patterns](https://github.com/Chandramani/mcp-server-patterns) | Reference patterns for connecting agents to tools and services through MCP. |
 | [saas-propensity](https://github.com/Chandramani/saas-propensity) | Predicts churn, flat renewal and upsell likelihoods for SaaS accounts. |
 
 <details>
@@ -22,7 +22,7 @@ I build AI products for revenue teams and commerce, spanning search, predictive 
 - [agent-loops](https://github.com/Chandramani/agent-loops) — Act, verify, react to events and learn from traces.
 - [agentic-rag](https://github.com/Chandramani/agentic-rag) — Retrieval across sources, evidence grading and answer checks.
 - [agent-memory-context-engineering](https://github.com/Chandramani/agent-memory-context-engineering) — Tool selection, context pruning, compaction and memory.
-- [mcp-server-patterns](https://github.com/Chandramani/mcp-server-patterns) — Reference patterns for MCP tools, jobs, skills and access scopes.
+- [agent-evals](https://github.com/Chandramani/agent-evals) — Evaluates agent behavior through traces, evaluators and regression checks.
 - [agent-readiness-check](https://github.com/Chandramani/agent-readiness-check) — Checks whether a web page can be found, quoted and acted on by AI agents.
 - [job-title-persona](https://github.com/Chandramani/job-title-persona) — Predicts department, job level and sales persona from job titles.
 
