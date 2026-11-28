@@ -16,6 +16,7 @@ Small, tested, dependency-free Python projects on the parts of agentic AI that d
 |---|---|
 | [agent-evals](https://github.com/Chandramani/agent-evals) | Evaluates what an agent does, not just what it says: traces, code and judge evaluators, error analysis, version comparison and a release gate. |
 | [agent-loops](https://github.com/Chandramani/agent-loops) | The four loops around an agent: act, verify, react to events and learn from traces. Works with LangChain Deep Agents. |
+| [agentic-rag](https://github.com/Chandramani/agentic-rag) | Agentic RAG on LangGraph: tool routing, hybrid retrieval across sources, evidence grading, answer checks and abstention. |
 | [agent-memory-context-engineering](https://github.com/Chandramani/agent-memory-context-engineering) | Context engineering: search, tool selection, pruning, compaction, scratchpads and long-term memory. |
 | [agent-readiness-check](https://github.com/Chandramani/agent-readiness-check) | A GEO and AEO audit: checks whether a web page can be found, quoted and acted on by AI agents. |
 
