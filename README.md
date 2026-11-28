@@ -10,7 +10,7 @@ I build AI for revenue teams, in two kinds: agentic systems that run in producti
 
 ### What I'm building in the open
 
-Small, tested Python projects. Each one runs offline and says plainly what it has and hasn't been tested on.
+Small, tested Python projects. Each one says plainly what it has and hasn't been tested on.
 
 **Agentic AI:** the parts that decide whether an agent works in production.
 
