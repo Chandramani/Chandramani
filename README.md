@@ -2,7 +2,7 @@
 
 AI and product leader, co-founder of GTM Buddy. 16 years across data science, engineering and product.
 
-I build agentic AI systems that run in production: agents, MCP servers, retrieval, and the evaluation that keeps them honest.
+I build AI for revenue teams, in two kinds: agentic systems that run in production (agents, MCP servers, retrieval and their evaluation), and the predictive machine learning behind revenue decisions (who will renew, who will buy, who to talk to).
 
 - **Now:** Co-founder and Head of Product at GTM Buddy. Built Nucleus, our agentic AI platform, and its MCP server, which lets customers' own AI agents read from and act on the product.
 - **Before:** founded the data science function at Gainsight; led data science at Zomato Hyperpure.
@@ -10,7 +10,9 @@ I build agentic AI systems that run in production: agents, MCP servers, retrieva
 
 ### What I'm building in the open
 
-Small, tested Python projects on the parts of agentic AI that decide whether it works in production, plus applied machine learning for SaaS and go-to-market teams.
+Small, tested Python projects. Each one runs offline and says plainly what it has and hasn't been tested on.
+
+**Agentic AI:** the parts that decide whether an agent works in production.
 
 | Project | What it does |
 |---|---|
@@ -19,6 +21,11 @@ Small, tested Python projects on the parts of agentic AI that decide whether it 
 | [agentic-rag](https://github.com/Chandramani/agentic-rag) | Agentic RAG on LangGraph: tool routing, hybrid retrieval across sources, evidence grading, answer checks and abstention. |
 | [agent-memory-context-engineering](https://github.com/Chandramani/agent-memory-context-engineering) | Context engineering: search, tool selection, pruning, compaction, scratchpads and long-term memory. |
 | [agent-readiness-check](https://github.com/Chandramani/agent-readiness-check) | A GEO and AEO audit: checks whether a web page can be found, quoted and acted on by AI agents. |
+
+**Applied machine learning for revenue teams:** predictions a go-to-market team can act on.
+
+| Project | What it does |
+|---|---|
 | [saas-propensity](https://github.com/Chandramani/saas-propensity) | Renewal propensity for SaaS accounts: churn, flat renewal or upsell likelihoods from any customer's data, with automatic feature and model selection. |
 | [job-title-persona](https://github.com/Chandramani/job-title-persona) | Predicts department, job level and sales persona (economic buyer, decision maker and more) from a job title, with a replaceable ontology. |
 
@@ -26,6 +33,7 @@ Small, tested Python projects on the parts of agentic AI that decide whether it 
 
 - Deterministic code where a rule can decide, a model where judgment is needed, and an evaluation for every place a model is used.
 - Measure before and after. A change ships when it fixes something and breaks nothing that worked.
+- The simplest thing that works wins. A rule beats a model, and a simple model beats a complex one, until the numbers say otherwise.
 - Agents do the delivery. People set the direction and check the results.
 
 ### Earlier work
