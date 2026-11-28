@@ -21,7 +21,7 @@ Small, tested Python projects. Each one says plainly what it has and hasn't been
 | [agentic-rag](https://github.com/Chandramani/agentic-rag) | Agentic RAG on LangGraph: tool routing, hybrid retrieval across sources, evidence grading, answer checks and abstention. |
 | [agent-memory-context-engineering](https://github.com/Chandramani/agent-memory-context-engineering) | Context engineering: search, tool selection, pruning, compaction, scratchpads and long-term memory. |
 | [agent-readiness-check](https://github.com/Chandramani/agent-readiness-check) | A GEO and AEO audit: checks whether a web page can be found, quoted and acted on by AI agents. |
-| [mcp-server-patterns](https://github.com/Chandramani/mcp-server-patterns) | A reference MCP server: tool hints, elicitation, tool-change notifications, file upload and download, long-running jobs and skills. |
+| [mcp-server-patterns](https://github.com/Chandramani/mcp-server-patterns) | A reference MCP server: tool hints, elicitation, tool-change notifications, file upload and download, long-running jobs, skills over MCP and OAuth scopes. |
 
 **Applied machine learning for revenue teams:** predictions a go-to-market team can act on.
 
