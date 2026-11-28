@@ -10,7 +10,7 @@ I build agentic AI systems that run in production: agents, MCP servers, retrieva
 
 ### What I'm building in the open
 
-Small, tested Python projects on the parts of agentic AI that decide whether it works in production, plus applied machine learning for SaaS.
+Small, tested Python projects on the parts of agentic AI that decide whether it works in production, plus applied machine learning for SaaS and go-to-market teams.
 
 | Project | What it does |
 |---|---|
@@ -20,6 +20,7 @@ Small, tested Python projects on the parts of agentic AI that decide whether it 
 | [agent-memory-context-engineering](https://github.com/Chandramani/agent-memory-context-engineering) | Context engineering: search, tool selection, pruning, compaction, scratchpads and long-term memory. |
 | [agent-readiness-check](https://github.com/Chandramani/agent-readiness-check) | A GEO and AEO audit: checks whether a web page can be found, quoted and acted on by AI agents. |
 | [saas-propensity](https://github.com/Chandramani/saas-propensity) | Renewal propensity for SaaS accounts: churn, flat renewal or upsell likelihoods from any customer's data, with automatic feature and model selection. |
+| [job-title-persona](https://github.com/Chandramani/job-title-persona) | Predicts department, job level and sales persona (economic buyer, decision maker and more) from a job title, with a replaceable ontology. |
 
 ### How I work
 
