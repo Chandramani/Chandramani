@@ -24,15 +24,10 @@ Most of these started as a way to work through a problem properly, with real dat
 - [agent-eval-harness](https://github.com/Chandramani/agent-eval-harness): tests an agent's tool use, with a release gate and a check on whether the model judge agrees with people.
 - [agent-readiness-check](https://github.com/Chandramani/agent-readiness-check): can AI agents find, quote and act on your web page?
 
-**Prediction**
+**Machine Learning & NLP**
 - [saas-propensity](https://github.com/Chandramani/saas-propensity): churn, flat renewal and upsell likelihoods for SaaS accounts.
 - [job-title-persona](https://github.com/Chandramani/job-title-persona): department, job level and sales persona from a job title.
 
 Earlier: [learningApacheMahout](https://github.com/Chandramani/learningApacheMahout) and [mr_design_patterns](https://github.com/Chandramani/mr_design_patterns), from my machine learning and MapReduce-on-Hadoop days.
-
-### How I work
-
-- I use rules where they're enough and models where judgment is needed, and I measure both.
-- People set the direction and review the outcomes. Agents help get the work done.
 
 [LinkedIn](https://www.linkedin.com/in/chandramanitiwary)
