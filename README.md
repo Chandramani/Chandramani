@@ -1,39 +1,38 @@
 # Chandramani Tiwary
 
-AI and product leader, co-founder of GTM Buddy. 16 years across data science, engineering and product.
+I'm co-founder and Head of AI & Product at GTM Buddy. I've spent 16 years across data science, engineering and product, mostly building AI for revenue teams and commerce: search, predictive models, and lately agents that use tools and take action.
 
-I build AI products for revenue teams and commerce, spanning search, predictive models and agents that use tools and take action.
+- **Now:** At GTM Buddy I built Nucleus, our agentic AI platform, and its MCP server.
+- **Before:** I started the data science team at Gainsight and led data science at Zomato Hyperpure. I've built search systems at both Hyperpure and GTM Buddy.
+- **Writing:** I'm working on a book, *Design Patterns for Reliable AI Agents*, with runnable examples and evaluations of how agents fail.
+- **Author:** I wrote *Learning Apache Mahout* (Packt, 2015). [Book code](https://github.com/Chandramani/learningApacheMahout).
 
-- **Now:** Co-founder and Head of AI & Product at GTM Buddy. Built Nucleus, our agentic AI platform, and its MCP server.
-- **Before:** Founded the data science function at Gainsight; led data science at Zomato Hyperpure. Built search systems at Hyperpure and GTM Buddy.
-- **Author:** *Learning Apache Mahout* (Packt, 2015). [Book code](https://github.com/Chandramani/learningApacheMahout).
+### Projects
 
-### Featured projects
+Most of these started as a way to work through a problem properly, with real data and an honest evaluation.
 
-| Project | What it does |
-|---|---|
-| [Son of Anton](https://github.com/Chandramani/son-of-anton) | A personal agent powered by an LLM, with MCP connections, reusable skills and approval-controlled actions. Early working CLI. |
-| [search-evals](https://github.com/Chandramani/search-evals) | Tells whether a search change improved results or just changed them, using public relevance judgments, comparison reports and regression gates. |
-| [saas-propensity](https://github.com/Chandramani/saas-propensity) | Predicts churn, flat renewal and upsell likelihoods for SaaS accounts. |
+**Agents**
+- [son-of-anton](https://github.com/Chandramani/son-of-anton): my personal agent, with MCP connections, reusable skills, and actions that wait for my approval. Early, but the CLI works.
+- [agent-loops](https://github.com/Chandramani/agent-loops): the loops I think every agent needs around it: act, verify, react to events, and learn from its own traces.
+- [agentic-rag](https://github.com/Chandramani/agentic-rag): retrieval across sources that grades its evidence and checks its answers before giving them.
+- [agent-memory-context-engineering](https://github.com/Chandramani/agent-memory-context-engineering): how to pick tools, prune and compact context, and give agents memory.
+- [mcp-server-patterns](https://github.com/Chandramani/mcp-server-patterns): the MCP patterns I keep reaching for when connecting agents to tools and services.
 
-<details>
-<summary>More projects</summary>
+**Evaluation**
+- [search-evals](https://github.com/Chandramani/search-evals): answers the question I ask after every search change: did it get better, or just different? Public benchmarks, an anonymised CMS benchmark, and regression gates.
+- [agent-evals](https://github.com/Chandramani/agent-evals): evaluating what an agent actually does, from traces, evaluators and regression checks.
+- [agent-eval-harness](https://github.com/Chandramani/agent-eval-harness): tests an agent's tool use, with a release gate and a check on whether the model judge agrees with people.
+- [agent-readiness-check](https://github.com/Chandramani/agent-readiness-check): can AI agents find, quote and act on your web page?
 
-- [mcp-server-patterns](https://github.com/Chandramani/mcp-server-patterns) — Reference patterns for connecting agents to tools and services through MCP.
-- [agent-loops](https://github.com/Chandramani/agent-loops) — Act, verify, react to events and learn from traces.
-- [agentic-rag](https://github.com/Chandramani/agentic-rag) — Retrieval across sources, evidence grading, answer checks, guardrails and layered evaluation.
-- [agent-memory-context-engineering](https://github.com/Chandramani/agent-memory-context-engineering) — Tool selection, context pruning, compaction and memory.
-- [agent-evals](https://github.com/Chandramani/agent-evals) — Evaluates agent behavior through traces, evaluators and regression checks.
-- [agent-readiness-check](https://github.com/Chandramani/agent-readiness-check) — Checks whether a web page can be found, quoted and acted on by AI agents.
-- [job-title-persona](https://github.com/Chandramani/job-title-persona) — Predicts department, job level and sales persona from job titles.
+**Prediction**
+- [saas-propensity](https://github.com/Chandramani/saas-propensity): churn, flat renewal and upsell likelihoods for SaaS accounts.
+- [job-title-persona](https://github.com/Chandramani/job-title-persona): department, job level and sales persona from a job title.
 
-Earlier work: [learningApacheMahout](https://github.com/Chandramani/learningApacheMahout) and [mr_design_patterns](https://github.com/Chandramani/mr_design_patterns), covering machine learning and MapReduce on Hadoop.
-
-</details>
+Earlier: [learningApacheMahout](https://github.com/Chandramani/learningApacheMahout) and [mr_design_patterns](https://github.com/Chandramani/mr_design_patterns), from my machine learning and MapReduce-on-Hadoop days.
 
 ### How I work
 
-- Use rules where they suffice and models where judgment is needed; evaluate the results.
-- People set the direction and review the outcomes. Agents help deliver the work.
+- I use rules where they're enough and models where judgment is needed, and I measure both.
+- People set the direction and review the outcomes. Agents help get the work done.
 
 [LinkedIn](https://www.linkedin.com/in/chandramanitiwary)
