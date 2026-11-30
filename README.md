@@ -13,12 +13,13 @@ I build AI products for revenue teams and commerce, spanning search, predictive 
 | Project | What it does |
 |---|---|
 | [Son of Anton](https://github.com/Chandramani/son-of-anton) | A personal agent powered by an LLM, with MCP connections, reusable skills and approval-controlled actions. Early working CLI. |
-| [mcp-server-patterns](https://github.com/Chandramani/mcp-server-patterns) | Reference patterns for connecting agents to tools and services through MCP. |
+| [search-evals](https://github.com/Chandramani/search-evals) | Tells whether a search change improved results or just changed them, using public relevance judgments, comparison reports and regression gates. |
 | [saas-propensity](https://github.com/Chandramani/saas-propensity) | Predicts churn, flat renewal and upsell likelihoods for SaaS accounts. |
 
 <details>
 <summary>More projects</summary>
 
+- [mcp-server-patterns](https://github.com/Chandramani/mcp-server-patterns) — Reference patterns for connecting agents to tools and services through MCP.
 - [agent-loops](https://github.com/Chandramani/agent-loops) — Act, verify, react to events and learn from traces.
 - [agentic-rag](https://github.com/Chandramani/agentic-rag) — Retrieval across sources, evidence grading, answer checks, guardrails and layered evaluation.
 - [agent-memory-context-engineering](https://github.com/Chandramani/agent-memory-context-engineering) — Tool selection, context pruning, compaction and memory.
