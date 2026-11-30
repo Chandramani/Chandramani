@@ -27,5 +27,3 @@ Most of these started as a way to work through a problem properly, with real dat
 **Machine Learning & NLP**
 - [saas-propensity](https://github.com/Chandramani/saas-propensity): churn, flat renewal and upsell likelihoods for SaaS accounts.
 - [job-title-persona](https://github.com/Chandramani/job-title-persona): department, job level and sales persona from a job title.
-
-Earlier: [learningApacheMahout](https://github.com/Chandramani/learningApacheMahout) and [mr_design_patterns](https://github.com/Chandramani/mr_design_patterns), from my machine learning and MapReduce-on-Hadoop days.
