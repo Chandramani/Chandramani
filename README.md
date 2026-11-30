@@ -1,6 +1,6 @@
 # Chandramani Tiwary
 
-I'm co-founder and Head of AI & Product at GTM Buddy. I've spent 16 years across data science, engineering and product, mostly building AI for revenue teams and commerce: search, predictive models, and lately agents that use tools and take action.
+I'm co-founder and Head of AI & Product at GTM Buddy. I've spent 16 years across data science, engineering and product, mostly building AI for revenue teams and commerce: search, predictive models, voice of customer analysis and lately agents that use tools and take action. [LinkedIn](https://www.linkedin.com/in/chandramanitiwary)
 
 - **Now:** At GTM Buddy I built Nucleus, our agentic AI platform, and its MCP server.
 - **Before:** I started the data science team at Gainsight and led data science at Zomato Hyperpure. I've built search systems at both Hyperpure and GTM Buddy.
@@ -29,5 +29,3 @@ Most of these started as a way to work through a problem properly, with real dat
 - [job-title-persona](https://github.com/Chandramani/job-title-persona): department, job level and sales persona from a job title.
 
 Earlier: [learningApacheMahout](https://github.com/Chandramani/learningApacheMahout) and [mr_design_patterns](https://github.com/Chandramani/mr_design_patterns), from my machine learning and MapReduce-on-Hadoop days.
-
-[LinkedIn](https://www.linkedin.com/in/chandramanitiwary)
