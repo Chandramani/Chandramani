@@ -4,7 +4,7 @@ AI and product leader, co-founder of GTM Buddy. 16 years across data science, en
 
 I build AI products for revenue teams and commerce, spanning search, predictive models and agents that use tools and take action.
 
-- **Now:** Co-founder and Head of Product at GTM Buddy. Built Nucleus, our agentic AI platform, and its MCP server.
+- **Now:** Co-founder and Head of AI & Product at GTM Buddy. Built Nucleus, our agentic AI platform, and its MCP server.
 - **Before:** Founded the data science function at Gainsight; led data science at Zomato Hyperpure. Built search systems at Hyperpure and GTM Buddy.
 - **Author:** *Learning Apache Mahout* (Packt, 2015). [Book code](https://github.com/Chandramani/learningApacheMahout).
 
