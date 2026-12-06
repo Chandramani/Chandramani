@@ -22,7 +22,7 @@ Most of these started as a way to work through a problem properly, with real dat
 - [search-evals](https://github.com/Chandramani/search-evals): answers the question I ask after every search change: did it get better, or just different? Public benchmarks, an anonymised CMS benchmark, and regression gates.
 - [agent-evals](https://github.com/Chandramani/agent-evals): evaluating what an agent actually does, from traces, evaluators and regression checks.
 - [agent-eval-harness](https://github.com/Chandramani/agent-eval-harness): tests an agent's tool use, with a release gate and a check on whether the model judge agrees with people.
-- [agent-readiness-check](https://github.com/Chandramani/agent-readiness-check): can AI agents find, quote and act on your web page?
+- [aeo-geo-check](https://github.com/Chandramani/aeo-geo-check): AEO and GEO checks for a brand. Do ChatGPT, Claude and Gemini name it when buyers ask, which pages do they cite, and can AI crawlers reach, read and quote its site?
 
 **Machine Learning & NLP**
 - [saas-propensity](https://github.com/Chandramani/saas-propensity): churn, flat renewal and upsell likelihoods for SaaS accounts.
