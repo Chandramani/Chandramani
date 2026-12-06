@@ -12,7 +12,7 @@ I'm co-founder and Head of AI & Product at GTM Buddy. I've spent 16 years across
 Most of these started as a way to work through a problem properly, with real data and an honest evaluation.
 
 **Agents**
-- [son-of-anton](https://github.com/Chandramani/son-of-anton): my personal agent, with MCP connections, reusable skills, and actions that wait for my approval. Early, but the CLI works.
+- [ATRM — Assistant to the Regional Manager](https://github.com/Chandramani/atrm): my personal agent, with MCP connections, reusable skills, and actions that wait for my approval.
 - [agent-loops](https://github.com/Chandramani/agent-loops): the loops I think every agent needs around it: act, verify, react to events, and learn from its own traces.
 - [agentic-rag](https://github.com/Chandramani/agentic-rag): retrieval across sources that grades its evidence and checks its answers before giving them.
 - [agent-memory-context-engineering](https://github.com/Chandramani/agent-memory-context-engineering): how to pick tools, prune and compact context, and give agents memory.
