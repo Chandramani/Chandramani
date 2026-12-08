@@ -12,6 +12,7 @@ I'm a co-founder of GTM Buddy, where I've led both AI engineering and product. I
 Most of these started as a way to work through a problem properly, with real data and an honest evaluation.
 
 **Agents**
+- [AI Product Factory](https://github.com/Chandramani/ai-product-factory): coordinates Codex or Claude Code across repositories, with fresh sessions for planning, building and review, independent checks, and a verified merge queue.
 - [ATRM — Assistant to the Regional Manager](https://github.com/Chandramani/atrm): my personal agent, with MCP connections, reusable skills, and actions that wait for my approval.
 - [agent-loops](https://github.com/Chandramani/agent-loops): the loops I think every agent needs around it: act, verify, react to events, and learn from its own traces.
 - [agentic-rag](https://github.com/Chandramani/agentic-rag): retrieval across sources that grades its evidence and checks its answers before giving them.
