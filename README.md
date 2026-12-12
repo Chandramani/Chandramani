@@ -4,7 +4,7 @@ I'm a co-founder of GTM Buddy, where I've led both AI engineering and product. I
 
 - **Now:** At GTM Buddy I built Nucleus, our agentic AI platform, and its MCP server.
 - **Before:** I started the data science team at Gainsight and led data science at Zomato Hyperpure. I've built search systems at both Hyperpure and GTM Buddy.
-- **Writing:** I'm working on a book, *The System Behind the Agent*, with runnable examples and evaluations of how agents fail.
+- **Writing:** I'm working on a book, *Agent System Engineering*, with runnable examples and evaluations of how agents fail.
 - **Author:** I wrote *Learning Apache Mahout* (Packt, 2015). [Book code](https://github.com/Chandramani/learningApacheMahout).
 
 ### Projects
